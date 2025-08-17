@@ -1,0 +1,24 @@
+*{
+    font-size: 30px;
+    font-weight: 500px;
+}
+h3{
+    color: greenyellow;
+}
+
+h4{
+    color: pink;
+}
+
+.myclass{
+    color: orange;
+}
+
+#myid{
+    color: rgb(255, 153, 0);
+}
+
+h5,p{
+    color: crimson;
+}
+
